@@ -16,7 +16,7 @@
     ],
 
     "require": {
-        "gravity-framework/gravity-core": "^0.15"
+        "gravity-framework/gravity-core": "^1.0"
     },
 
     "autoload": {
